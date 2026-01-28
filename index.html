@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.6.0/dist/full.min.css" rel="stylesheet" type="text/css" />
+    <!-- dayshiui -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- <font></font> -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;800&display=swap" rel="stylesheet">
+
+    <!-- telwin config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        clifford: '#da373d',
+                        "bg-primary": "#FF4240" ;
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- font <style></style> -->
+    <style>
+        .font-marope {
+            font-family: 'Manrope', sans-serif;
+        }
+    </style>
+    <title>Hockeys</title>
+</head>
+
+<body class="font-marope ">
+    <header class="container mx-auto">
+        <div>
+            <div class="navbar bg-base-100">
+                <div class="navbar-start">
+                    <div class="dropdown">
+                        <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                                stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M4 6h16M4 12h8m-8 6h16" />
+                            </svg>
+                        </div>
+                        <ul tabindex="0"
+                            class="menu menu-sm dropdown-content mt-3 z-[1] p-2 shadow bg-base-100 rounded-box w-52">
+                            <a class="text-red-500">Home</a>
+                            <a>About</a>
+                            <a>Pages</a>
+                            <a>Blog</a>
+                            <a>Pages</a>
+                            <a>Contact</a>
+                        </ul>
+                    </div>
+                    <a class="btn btn-ghost text-4xl font-extrabold">Hockey<span class="text-red-500">’</span>s</a>
+                </div>
+                <div class="navbar-center gap-10 hidden lg:flex">
+                    <a class="text-red-500">Home</a>
+                    <a>About</a>
+                    <a>Pages</a>
+                    <a>Blog</a>
+                    <a>Pages</a>
+                    <a>Contact</a>
+                </div>
+                <div class=" navbar-end">
+                    <img class=" px-6 hidden lg:flex " src="Images/Frame (1).svg" alt="">
+                    <a class="btn bg-red-500">Get Ticket</a>
+                </div>
+            </div>
+        </div>
+        <div class="carousel w-full">
+            <div id="slide1" class="carousel-item relative w-full pt-8">
+                <img src="Images/1.png" class="w-full" />
+                <div class="absolute flex justify-between transform -translate-y-1/2 left-5 right-5 top-1/2">
+                    <a href="#slide4" class="btn btn-circle">❮</a>
+                    <a href="#slide2" class="btn btn-circle">❯</a>
+                </div>
+            </div>
+            <div id="slide2" class=" carousel-item relative w-full">
+                <img src="Images/4.png" class="w-full" />
+                <div class="absolute flex justify-between transform -translate-y-1/2 left-5 right-5 top-1/2">
+                    <a href="#slide1" class="btn btn-circle">❮</a>
+                    <a href="#slide3" class="btn btn-circle">❯</a>
+                </div>
+            </div>
+        </div>
+        <div class="lg:h-[200px] lg:w-[600px] bg-black lg:translate-x-[600px] lg:-translate-y-64 p-4  gap-y-10 ">
+            <h5 class="text-white text-xl font-medium">Meet all the heroes from the field</h5>
+            <p class="text-white text-xs font-normal mt-6">Dit amet consectetur. Condimentum dignissim adipiscing
+                aliquam turpis placerat dolor. Purus urna in sit nullam proin.</p>
+
+        </div>
+    </header>
+    <main>
+        <section class="container mx-auto">
+            <div class="justify-center text-center items-center mt-32 space-y-5">
+                <h2 class="text-4xl font-extrabold ">Professional Hockeys Club</h2>
+                <p class="text-base font-sans space-x-4">Dit amet consectetur. Condimentum dignissim adipiscing aliquam
+                    turpis placerat <br> dolor. Purus urna in sit nullam proin. </p>
+                <div class="flex flex-col lg:flex-row  justify-between items-center">
+                    <div class="card items-center">
+                        <figure class="px-10 pt-10">
+                            <img src="Images/Group 9.svg" alt="Shoes" class="rounded-xl translate-x-8" />
+                            <h1 class=" text-2xl font-extrabold -translate-x-12 items-center">87%</h1>
+                        </figure>
+                        <div class="card-body space-x-5 items-center">
+                            <h2 class=" text-2xl font-semibold card-title">Prayer Facility</h2>
+                            <p class="text-xs font-sans">Amet consectetur. Condimentum dignissim adipiscing .</p>
+                        </div>
+                    </div>
+                    <div class="card items-center">
+                        <figure class="px-10 pt-10">
+                            <img src="Images//Group 9 (1).svg  " alt="Shoes" class="rounded-xl translate-x-8" />
+                            <h1 class="text-2xl font-extrabold -translate-x-12 items-center">90%</h1>
+                        </figure>
+                        <div class="card-body space-x-5 items-center ">
+                            <h2 class=" text-2xl font-semibold card-title">Senior Player</h2>
+                            <p class="text-xs font-sans">Amet consectetur. Condimentum dignissim adipiscing .</p>
+                        </div>
+                    </div>
+                    <div class="card items-center">
+                        <figure class="px-10 pt-10">
+                            <img src="Images//Group 9 (2).svg  " alt="Shoes" class="rounded-xl translate-x-8" />
+                            <h1 class="text-2xl font-extrabold -translate-x-12 items-center">95%</h1>
+                        </figure>
+                        <div class="card-body space-x-5 items-center ">
+                            <h2 class=" text-2xl font-semibold card-title">Senior Player</h2>
+                            <p class="text-xs font-sans">Amet consectetur. Condimentum dignissim adipiscing .</p>
+                        </div>
+                    </div>
+                    <div class="card items-center">
+                        <figure class="px-10 pt-10">
+                            <img src="Images//Group 9 (3).svg " alt="Shoes" class="rounded-xl translate-x-8" />
+                            <h1 class=" text-2xl font-extrabold -translate-x-12 items-center">80%</h1>
+                        </figure>
+                        <div class="card-body space-x-5 items-center ">
+                            <h2 class=" text-2xl font-semibold card-title">Prayer Facility</h2>
+                            <p class="text-xs font-sans">Amet consectetur. Condimentum dignissim adipiscing .</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="container mx-auto">
+            <div class="text-center items-center  ">
+                <h3 class="text-3xl font-extrabold">Program Sections</h3>
+                <h1 class="text-xm mt-2 font-medium">Dit amet consectetur. Condimentum dignissim adipiscing aliquam
+                    turpis placerat <br> dolor. Purus urna in sit nullam proin. </h1>
+                <div>
+                </div>
+                <div>
+                    <div class="grid grid-cols-1 lg:grid-cols-2 mx-6 mt-14 gap-6 ">
+                        <div class="card ">
+                            <figure><img src="Images/2.png" alt=" " /></figure>
+                            <div class=" mt-2 -translate-y-48 lg:-translate-x-16">
+                                <h2 class="text-2xl  mb-5 font-extrabold text-white">Junior Program</h2>
+                                <p class="mb-3 text-xs font-medium text-white">Dolor sit amet consectetur. Ut urna diam
+                                    quis
+                                    sagittis.Elit elit enim sagittis turpis in magna. Id et sed euismod natoque
+                                     amet
+                                    nunc morbi nulla. Tortor congue sed et in.
+                                </p>
+                                <button class="btn bg-[#FF4240] w-32 h-7 text-white">Register Now!</button>
+                            </div>
+                        </div>
+                        <div class="card space-x-5">
+                            <figure><img src="Images/3.png" alt="Shoes" /></figure>
+                            <div class=" m-2 -translate-y-48 lg:-translate-x-16">
+                                <h2 class="text-2xl font-extrabold mb-5  text-white">Junior Program</h2>
+                                <p class="mb-3 text-xs font-medium text-white">Dolor sit amet consectetur. Ut urna diam
+                                    quis sagittis. Elit elit enim sagittis turpis in magna. Id et sed euismod
+                                    natoque amet nunc morbi nulla. Tortor congue sed et in.</p>
+                                <button class="btn bg-[#FF4240] w-32 h-7 text-white">Register Now!</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <div class=" -translate-y-36 lg:translate-x-10">
+                        <img src="Images/4.png" alt="">
+                    </div>
+                    <div class=" -translate-y-80 lg:-translate-x-96">
+                        <h2 class="text-2xl font-extrabold mb-5 text-white">Junior Program</h2>
+                        <p class="mb-3 text-xs font-medium text-white">Dolor sit amet consectetur. Ut urna diam
+                            quis sagittis. Elit elit <br>enim sagittis turpis in magna. Id et sed euismod
+                            natoque <br> amet nunc morbi nulla. Tortor congue sed et in.</p>
+                        <button class="btn bg-[#FF4240] w-32 h-7 text-white">Register Now!</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="container mx-auto">
+            <div>
+                <div class=" mb-36 items-center text-center ">
+                    <h2 class="text-3xl font-extrabold mb-5">Our New Products</h2>
+                    <p class="text-xs font-medium">Dit amet consectetur. Condimentum dignissim adipiscing aliquam
+                        turpis
+                        placerat <br> dolor. Purus urna in sit nullam proin. </p>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 bg-[#FFFFFF]">
+                <div class="hero shadow-2xl">
+                    <div class="hero-content flex-col lg:flex-row">
+                        <img src="Images/5.png" class="max-w-sm rounded-lg shadow-2xl" />
+                        <div>
+                            <div class="flex gap-5 mt-16">
+                                <img src="Images//Frame.png" alt="">
+                                <a href="">5.0</a>
+                                <img src="Images//Frame (1).png" alt="">
+                                <a href="">50</a>
+                                <img src="Images/Frame (2).png" alt="">
+                                <a href="">250</a>
+                            </div>
+                            <h1 class="text-2xl font-extrabold mt-5">World Cup Flags Football</h1>
+                            <p class="py-6">Dolor sit amet consectetur. Ut urna diam quis sagittis. </p>
+                            <div class="flex gap-3">
+                                <h4 class="text-xl text-red-500 font-extrabold">Price - $22.00</h4>
+                                <img src="Images/Frame.svg" alt="">
+                                <h4 class="text-[#13131880] font-medium">Delivery Fee : Free</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero shadow-2xl ">
+                    <div class="hero-content flex-col lg:flex-row">
+                        <img src="Images/6.png" class="max-w-sm rounded-lg shadow-2xl" />
+                        <div>
+                            <div class="flex gap-5 mt-16">
+                                <img src="Images//Frame.png" alt="">
+                                <a href="">5.0</a>
+                                <img src="Images//Frame (1).png" alt="">
+                                <a href="">50</a>
+                                <img src="Images/Frame (2).png" alt="">
+                                <a href="">250</a>
+                            </div>
+                            <h1 class="text-2xl font-extrabold mt-5">World Cup Flags Football</h1>
+                            <p class="py-6">Dolor sit amet consectetur. Ut urna diam quis sagittis. </p>
+                            <div class="flex gap-3">
+                                <h4 class="text-xl text-red-500 font-extrabold">Price - $22.00</h4>
+                                <img src="Images/Frame 1.svg" alt="">
+                                <h4 class="text-[#13131880] font-medium">Delivery Fee : Free</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero shadow-2xl ">
+                    <div class="hero-content flex-col lg:flex-row">
+                        <img src="Images/7.png" class="max-w-sm rounded-lg shadow-2xl" />
+                        <div>
+                            <div class="flex gap-5 mt-16">
+                                <img src="Images//Frame.png" alt="">
+                                <a href="">5.0</a>
+                                <img src="Images//Frame (1).png" alt="">
+                                <a href="">50</a>
+                                <img src="Images/Frame (2).png" alt="">
+                                <a href="">250</a>
+                            </div>
+                            <h1 class="text-2xl font-extrabold mt-5">Cap For Hockeys</h1>
+                            <p class="py-6">Dolor sit amet consectetur. Ut urna diam quis sagittis. </p>
+                            <div class="flex gap-3">
+                                <h4 class="text-xl text-red-500 font-extrabold">Price - $22.00</h4>
+                                <img src="Images/Frame.svg" alt="">
+                                <h4 class="text-[#13131880] font-medium">Delivery Fee : Free</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero shadow-2xl">
+                    <div class="hero-content flex-col lg:flex-row">
+                        <img src="Images/8.png" class="max-w-sm rounded-lg shadow-2xl" />
+                        <div>
+                            <div class="flex gap-5 mt-16">
+                                <img src="Images//Frame.png" alt="">
+                                <a href="">5.0</a>
+                                <img src="Images//Frame (1).png" alt="">
+                                <a href="">50</a>
+                                <img src="Images/Frame (2).png" alt="">
+                                <a href="">250</a>
+                            </div>
+                            <h1 class="text-2xl font-extrabold mt-5">World Cup Flags Football</h1>
+                            <p class="py-6">Dolor sit amet consectetur. Ut urna diam quis sagittis. </p>
+                            <div class="flex gap-3">
+                                <h4 class="text-xl text-red-500 font-extrabold">Price - $22.00</h4>
+                                <img src="Images/Frame.svg" alt="">
+                                <h4 class="text-[#13131880] font-medium">Delivery Fee : Free</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero shadow-2xl ">
+                    <div class="hero-content flex-col lg:flex-row">
+                        <img src="Images/9.png" class="max-w-sm rounded-lg shadow-2xl" />
+                        <div>
+                            <div class="flex gap-5 mt-16">
+                                <img src="Images//Frame.png" alt="">
+                                <a href="">5.0</a>
+                                <img src="Images//Frame (1).png" alt="">
+                                <a href="">50</a>
+                                <img src="Images/Frame (2).png" alt="">
+                                <a href="">250</a>
+                            </div>
+                            <h1 class="text-2xl font-extrabold mt-5">World Cup Flags Football</h1>
+                            <p class="py-6">Dolor sit amet consectetur. Ut urna diam quis sagittis. </p>
+                            <div class="flex gap-3">
+                                <h4 class="text-xl text-red-500 font-extrabold">Price - $22.00</h4>
+                                <img src="Images/Frame.svg" alt="">
+                                <h4 class="text-[#13131880] font-medium">Delivery Fee : Free</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero shadow-2xl">
+                    <div class="hero-content flex-col lg:flex-row">
+                        <img src="Images/10.png" class="max-w-sm rounded-lg shadow-2xl" />
+                        <div>
+                            <div class="flex gap-5 mt-16">
+                                <img src="Images//Frame.png" alt="">
+                                <a href="">5.0</a>
+                                <img src="Images//Frame (1).png" alt="">
+                                <a href="">50</a>
+                                <img src="Images/Frame (2).png" alt="">
+                                <a href="">250</a>
+                            </div>
+                            <h1 class="text-2xl font-extrabold mt-5">World Cup Flags Football</h1>
+                            <p class="py-6">Dolor sit amet consectetur. Ut urna diam quis sagittis. </p>
+                            <div class="flex gap-3">
+                                <h4 class="text-xl text-red-500 font-extrabold">Price - $22.00</h4>
+                                <img src="Images/Frame.svg" alt="">
+                                <h4 class="text-[#13131880] font-medium">Delivery Fee : Free</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+        <section class="container mx-auto">
+            <div>
+                <div class=" my-24 items-center text-center ">
+                    <h2 class="text-3xl font-extrabold mb-5">Clients Question</h2>
+                    <p class="text-xs font-medium">Dit amet consectetur. Condimentum dignissim adipiscing aliquam
+                        turpis
+                        placerat <br> dolor. Purus urna in sit nullam proin. </p>
+                </div>
+            </div>
+            <div class="border-solid border-2 border-[#1313181A] ">
+                <div class="hero">
+                    <div class="hero-content flex-col lg:flex-row">
+                        <img src="Images/11.png" class=" lg:max-w-sm rounded-lg " />
+                        <div class="gap-8">
+                            <div class="collapse collapse-plus">
+                                <input type="radio" name="my-accordion-3" checked="checked" />
+                                <div class="collapse-title text-xl font-semibold">
+                                    Our Equipment
+                                </div>
+                                <div class="collapse-content">
+                                    <p class="text-[#13131899] text-sm">Dolor sit amet consectetur. Ut urna diam quis
+                                        sagittis. Elit elit enim sagittis turpis in magna.</p>
+                                </div>
+                            </div>
+                            <div class="collapse collapse-plus">
+                                <input type="radio" name="my-accordion-3" />
+                                <div class="collapse-title text-xl font-medium">
+                                    Hockey Training
+                                </div>
+                                <div class="collapse-content">
+                                    <p class="text-[#13131899] text-sm">Hockey training tips and videos to help you
+                                        become a better hockey player. We provide you with workouts and drills you can
+                                        do to become a faster, better ...</p>
+                                </div>
+                            </div>
+                            <div class="collapse collapse-plus">
+                                <input type="radio" name="my-accordion-3" />
+                                <div class="collapse-title text-xl font-medium">
+                                    Private Lessons
+                                </div>
+                                <div class="collapse-content">
+                                    <p class="text-[#13131899] text-sm">Posing as a private tutor, Azra secretly coaches
+                                        students on achieving their goals in life and love - but not without a few bumps
+                                        in the road.</p>
+                                </div>
+                            </div>
+                            <div class="collapse collapse-plus">
+                                <input type="radio" name="my-accordion-3" />
+                                <div class="collapse-title text-xl font-medium">
+                                    Ski Touring
+                                </div>
+                                <div class="collapse-content">
+                                    <p class="text-[#13131899] text-sm">Ski touring is skiing in the backcountry on
+                                        unmarked or unpatrolled areas. Touring is typically done off-piste and outside
+                                        of ski resorts, and may extend over a period of more than one day. It is similar
+                                        to backcountry skiing but excludes the use of a ski lift or transport.</p>
+                                </div>
+                            </div>
+                            <div class="collapse collapse-plus">
+                                <input type="radio" name="my-accordion-3" />
+                                <div class="collapse-title text-xl font-medium">
+                                    Booking
+                                </div>
+                                <div class="collapse-content">
+                                    <p class="text-[#13131899] text-sm">More than just your place to stay Booking.com
+                                        offers all types of accommodation. From take off to landing and everything in
+                                        between - book your whole trip with us.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- bonas -->
+            <section class="container mx-auto">
+                <div>
+                    <div class=" my-24 items-center text-center ">
+                        <h2 class="text-3xl font-extrabold mb-5">Get In Touch</h2>
+                        <p class="text-xs font-medium">Dit amet consectetur. Condimentum dignissim adipiscing aliquam
+                            turpis
+                            placerat <br> dolor. Purus urna in sit nullam proin. </p>
+                    </div>
+                    <div class="flex flex-col lg:flex-row gap-20">
+                        <div>
+                            <div class="card  bg-[#e5ecdd] my-6">
+                                <div class="card-body">
+                                    <img class="h-12 w-12" src="Images/Group 1171275317.png" alt="">
+                                    <p class="text-[#131318] text-xs">Phone Number: </p>
+                                    <h5 class="text-xl font-extrabold">hockeys@support.com</h5>
+                                </div>
+                            </div>
+                            <div class="card  bg-[#dfd9c3] my-6">
+                                <div class="card-body ">
+                                    <img class="h-12 w-12" src="Images/Group 1171275318.png" alt="">
+                                    <p class="text-[#131318] text-xs">Email: </p>
+                                    <h5 class="text-xl font-extrabold">(+62) 123-321-543</h5>
+                                </div>
+                            </div>
+                            <div class="card  bg-[#eedfa4] my-6">
+                                <div class="card-body">
+                                    <img class="h-12 w-12" src="Images/Group 1171275321.png" alt="">
+                                    <p class="text-[#131318] text-xs">Location: </p>
+                                    <h5 class="text-xl font-extrabold">152/1 Mohakhali Wireless Gate</h5>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="mt-10 gap-6 flex grid grid-cols-1 lg:grid-cols-2 border-spacing-1">
+                                <div class=" ">
+                                    <h3 class="text-[#131318] text-xl font-bold">Your Name</h3>
+                                    <input type="text" placeholder="Type here" class="input input-bordered w-80 h-10" />
+                                </div>
+                                <div>
+                                    <h3 class="text-[#131318] text-xl font-bold">Your Email</h3>
+                                    <input type="email" placeholder="Email" class="input input-bordered w-80 h-10">
+                                </div>
+                                <div class=" ">
+                                    <h3 class="text-[#131318] text-xl font-bold">Subject</h3>
+                                    <input type="text" placeholder="Enter your subject"
+                                        class="input input-bordered w-80 h-10" />
+                                </div>
+                                <div>
+                                    <h3 class="text-[#131318] text-xl font-bold">Your Nambar</h3>
+                                    <input type="text" placeholder="Enter your nambar"
+                                        class="input input-bordered w-80 h-10" />
+                                </div>
+                            </div>
+                            <div>
+                                <h3 class="text-[#131318] text-xl font-bold mt-5">Message</h3>
+                                <div class="flex flex-col">
+                                    <textarea class="input input-bordered h-80 mt-2" name="" id="" rows="8"
+                                        placeholder="Write your message"></textarea>
+                                    <button class="bg-red-500 text-white w-auto rounded-3xl mt-2 h-10">Send
+                                        Message</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <div class="bg-[#13131808] mt-12 text-center p-10 ">
+                        <h3 class="text-xl font-extrabold lg:mx-32">Social Media</h3>
+                        <div class="flex justify-center p-5 gap-5">
+                            <a href=""><img class="w-5 h-6" src="Images/twitter.svg" alt=""></a>
+                            <a href=""><img class="w-5 h-6" src="Images/facebook-f.svg" alt=""></a>
+                            <a href=""><img class="w-5 h-6" src="Images/instagram.svg" alt=""></a>
+                            <a href=""><img class="w-5 h-6" src="Images/github.svg" alt=""></a>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+        </section>
+    </main>
+    <footer class="mt-28 ">
+        <footer class="footer p-10 bg-[#131318] text-base-content">
+            <nav class="text-white">
+                <header class="text-3xl font-extrabold ">Get In Touch</header>
+                <p class="footer-title">Dit amet consectetur. Condimentum <br> adipiscing aliquam turpis placerat <br>
+                    dolor. Purus urna in
+                    sit nullam proin. </p>
+                <div class="flex gap-5 text-[#FFFFFFCC] mt-3 footer-title">
+                    <img src="Images/Frame (3).png" alt="">
+                    <a href="email">hockeys@support.com</a>
+                </div>
+                <div class="flex text-white gap-5 footer-title">
+                    <img src="Images/Frame (4).png" alt="">
+                    <a href="(+62) 123-321-543">(+62) 123-321-543</a>
+                </div>
+            </nav>
+            <nav class="text-white">
+                <header class="text-xl font-semibold">Company</header>
+                <a class="link link-hover footer-title">About us</a>
+                <a class="link link-hover footer-title">Contact</a>
+                <a class="link link-hover footer-title">Jobs</a>
+                <a class="link link-hover footer-title">Press kit</a>
+            </nav>
+            <nav class="text-white">
+                <header class="text-xl font-semibold"> Support</header>
+                <a class="link link-hover footer-title">Help Center</a>
+                <a class="link link-hover footer-title">FAQ</a>
+                <a class="link link-hover footer-title">Ticket Support</a>
+                <a class="link link-hover footer-title">Contact Us</a>
+            </nav>
+            <form class="text-white">
+                <header class="text-xl font-semibold">Services</header>
+                <a class="link link-hover footer-title">Academy</a>
+                <a class="link link-hover footer-title">Group Lesson</a>
+                <a class="link link-hover footer-title">Private Lesson</a>
+                <a class="link link-hover footer-title">Hockeys for kids</a>
+                <a class="link link-hover footer-title">Hockeys for Adult</a>
+            </form>
+        </footer>
+    </footer>
+</body>
+
+</html>
